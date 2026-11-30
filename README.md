@@ -1,4 +1,3 @@
-<img width="1817" height="936" alt="dash_board" src="https://github.com/user-attachments/assets/6a4b53da-fd45-4565-972d-0e449bed0bcd" />
 # SOCRAT — Car Service Center Management System
 
 **SOCRAT** (صيانة السيارات الألمانية) is a web application for a German-car service center, built with **Oracle APEX 26** and **Oracle Database**. It runs the whole visit of a car: the customer books online, reception opens a job card, technicians and the store work on it, the car goes through the wash, and the cashier issues the invoice and records payments. The manager follows everything from a live dashboard, and customers get a WhatsApp message when their booking is confirmed.
@@ -161,39 +160,13 @@ PL/SQL packages hold the business logic (for example `PKG_PAYMENT` for paid and 
 
 | Dashboard | Job cards | Invoice |
 |---|---|---|
-| ![Dashboard](docs/screen<img width="1846" height="905" alt="job_cards" src="https://github.com/user-attachments/assets/12f37b77-3c2c-47c7-b93a-e3c665800324" />
-![Uploading job_cards.png…]()
-<img width="1817" height="936" alt="dash_<img width="1846" height="905" alt="الحجوزات" src="https://github.com/user-attachments/assets/0b6d1845-5fac-41c3-ada6-87828dcd3c22" />
-<img width="1850" height="925" alt="user_roles" src="https://github.com/user-attachments/assets/27a2421e-5eed-47b1-aa8a-ffd7a20d7b12" />
-<img width="1850" height="925" alt="techinacls" src="https://github.com/user-attachments/assets/851216ca-4524-4b89-9db8-242669a2fa43" />
-<img width="1850" height="925" alt="supplies" src="https://github.com/user-attachments/assets/dc6fd7e0-a729-40ef-885c-f05ea4e0b06b" />
-<img width="1861" height="932" alt="servicess" src="https://github.com/user-attachments/assets/0fcfef3d-1c7e-4fe4-8e78-2d81a652170b" />
-<img width="1850" height="925" alt="services" src="https://github.com/user-attachments/assets/e83afbbe-e486-4a68-b111-bed8d9a7eb23" />
-<img width="1811" height="951" alt="Screenshot From 2026-11-24 05-07-18" src="https://github.com/user-attachments/assets/dc6b531e-2be6-4632-9d07-e63975dc306a" />
-<img width="1861" height="932" alt="recepits" src="https://github.com/user-attachments/assets/9ed4f347-0ba5-4593-aeb6-ce57db0e45d1" />
-<img width="1861" height="932" alt="receip_item" src="https://github.com/user-attachments/assets/d6623ee1-b78c-44a1-bd04-bca61716188f" />
-<img width="1850" height="925" alt="parts" src="https://github.com/user-attachments/assets/b8bbf131-e1c1-4f30-bb02-bd26ea020eea" />
-<img width="1850" height="925" alt="part_issued" src="https://github.com/user-attachments/assets/865f3bc9-7b92-475e-99ad-7b0359511af4" />
-<img width="1850" height="925" alt="notification" src="https://github.com/user-attachments/assets/cd572683-197b-4368-9af0-218bb98e8d6e" />
-<img width="1850" height="925" alt="log_in" src="https://github.com/user-attachments/assets/c56e710e-9303-4c2d-a4fd-1c0a79a6f83e" />
-<img width="1850" height="925" alt="innvoice" src="https://github.com/user-attachments/assets/2d072a67-0707-4926-9944-96b3f73b7796" />
-<img width="1850" height="925" alt="dashboard_light" src="https://github.com/user-attachments/assets/37bc4391-b2ca-4c96-bcfc-d20a07d8d214" />
-<img width="1817" height="936" alt="dash_board" src="https://github.com/user-attachments/assets/3de7d106-a62a-40c6-91ac-06c0ef9b73f6" />
-<img width="1850" height="925" alt="create_account" src="https://github.com/user-attachments/assets/f8bc7f9e-1dce-4afe-b7b3-acbe0eeae66f" />
-<img width="1850" height="925" alt="client_home_page" src="https://github.com/user-attachments/assets/0fa7258a-f524-40ba-9810-19dd18909dd0" />
-<img width="1846" height="905" alt="car_wash" src="https://github.com/user-attachments/assets/ff24dd35-d02d-4260-9b3b-ef914306f222" />
-<img width="1846" height="905" alt="cars_customers" src="https://github.com/user-attachments/assets/2b5c746c-7a8a-44e0-95cd-7e1a47e9bdaa" />
-board" src="https://github.com/user-attachments/assets/2dfe40a6-75d9-48bc-9bbf-36d8bec7d798" />
-shots/dashboard.png) | ![Job cards](docs/screenshots/job-cards.png) | ![Invoice](docs/screenshots/invoice.png) |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Job cards](docs/screenshots/job-cards.png) | ![Invoice](docs/screenshots/invoice.png) |
 
 | Login | Technicians | My cars |
 |---|---|---|
 | ![Login](docs/screenshots/login.png) | ![Technicians](docs/screenshots/technicians.png) | ![My cars](docs/screenshots/my-cars.png) |
 
-**WhatsApp booking confirmation**<img width="1837" height="907" alt="booking" src="https://github.com/user-attachments/assets/beb1413b-26f5-4ab8-8721-f21213e756b5" />
-<img width="1837" height="907" alt="appointement" src="https://github.com/user-attachments/assets/312e18ec-ad22-4421-bea9-1a9672aa6d50" />
-<img width="1837" height="907" alt="appointement" src="https://github.com/user-attachments/assets/02dbe862-2fd7-4c9d-ad70-9442a3e14c9e" />
-
+**WhatsApp booking confirmation**
 
 <img src="docs/screenshots/whatsapp.jpg" alt="WhatsApp booking confirmation" width="320">
 
