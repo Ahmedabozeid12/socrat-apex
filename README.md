@@ -1,19 +1,4 @@
-<img width="1846" height="905" alt="job_cards" src="https://github.com/user-attachments/assets/a88a394e-ade6-44fe-839c-c4d52bc8a877" />
-<img width="1850" height="925" alt="invvoice_vuew2" src="https://github.com/user-attachments/assets/312a29e5-c6a7-4f60-88b1-33fdf9b9f2f7" />
-<img width="1850" height="925" alt="invvoice_view" src="https://github.com/user-attachments/assets/d0c24e16-11ed-4ae5-bfce-27d312126c8d" />
-<img width="1850" height="925" alt="innvoice2" src="https://github.com/user-attachments/assets/02b42f01-03c3-4ba2-a64d-ed81f9db28b5" />
-<img width="1850" height="925" alt="innvoice" src="https://github.com/user-attachments/assets/8eb5b85f-705a-46e7-9532-9ff48179976c" />
-<img width="1850" height="925" alt="dashboard_light" src="https://github.com/user-attachments/assets/9310ca15-eaa1-44d1-bd9b-07db673f8de1" />
-<img width="1817" height="936" alt="dash_board" src="https://github.com/user-attachments/assets/7a456795-d5a9-4d19-a9de-450dab1fc754" />
-<img width="1850" height="925" alt="create_account" src="https://github.com/user-attachments/assets/019428d3-5faa-4eee-9002-27e12e65b9a3" />
-<img width="1850" height="925" alt="client_home_page" src="https://github.com/user-attachments/assets/81504761-468c-4c83-a4ee-e7bd47b89411" />
-<img width="1846" height="905" alt="car_wash" src="https://github.com/user-attachments/assets/63283116-78b2-4cea-8553-f9b69dcfd098" />
-<img width="1846" height="905" alt="cars_customers" src="https://github.com/user-attachments/assets/bbea1afc-49fd-4d80-ac60-7b090e2f9200" />
-<img width="1846" height="905" alt="car_lo" src="https://github.com/user-attachments/assets/aa205f92-83ec-4fd9-85d4-81141ceb055a" />
-<img width="1850" height="925" alt="car_client" src="https://github.com/user-attachments/assets/9930362c-9dae-4256-8731-418b65bf4a3b" />
-<img width="1850" height="925" alt="appointemetn2" src="https://github.com/user-attachments/assets/f3212650-fdb3-4682-84b6-609c259b8599" />
-<img width="1837" height="907" alt="appointement" src="https://github.com/user-attachments/assets/0c534784-dc5b-4955-8017-5a6d54234299" />
-<img width="1850" height="925" alt="add_car_client" src="https://github.com/user-attachments/assets/3b156b43-fa33-4d5d-bdb7-75278db82ee3" />
+
 # SOCRAT — Car Service Center Management System
 
 **SOCRAT** (صيانة السيارات الألمانية) is a web application for a German-car service center, built with **Oracle APEX 26** and **Oracle Database**. It runs the whole visit of a car: the customer books online, reception opens a job card, technicians and the store work on it, the car goes through the wash, and the cashier issues the invoice and records payments. The manager follows everything from a live dashboard, and customers get a WhatsApp message when their booking is confirmed.
@@ -173,7 +158,22 @@ PL/SQL packages hold the business logic (for example `PKG_PAYMENT` for paid and 
 > Export the app with App Builder → Export / Import → Export, and the schema with SQL Workshop → Utilities → Generate DDL, then put them in the folders above.
 
 ## Screenshots
-
+<img width="1846" height="905" alt="job_cards" src="https://github.com/user-attachments/assets/a88a394e-ade6-44fe-839c-c4d52bc8a877" />
+<img width="1850" height="925" alt="invvoice_vuew2" src="https://github.com/user-attachments/assets/312a29e5-c6a7-4f60-88b1-33fdf9b9f2f7" />
+<img width="1850" height="925" alt="invvoice_view" src="https://github.com/user-attachments/assets/d0c24e16-11ed-4ae5-bfce-27d312126c8d" />
+<img width="1850" height="925" alt="innvoice2" src="https://github.com/user-attachments/assets/02b42f01-03c3-4ba2-a64d-ed81f9db28b5" />
+<img width="1850" height="925" alt="innvoice" src="https://github.com/user-attachments/assets/8eb5b85f-705a-46e7-9532-9ff48179976c" />
+<img width="1850" height="925" alt="dashboard_light" src="https://github.com/user-attachments/assets/9310ca15-eaa1-44d1-bd9b-07db673f8de1" />
+<img width="1817" height="936" alt="dash_board" src="https://github.com/user-attachments/assets/7a456795-d5a9-4d19-a9de-450dab1fc754" />
+<img width="1850" height="925" alt="create_account" src="https://github.com/user-attachments/assets/019428d3-5faa-4eee-9002-27e12e65b9a3" />
+<img width="1850" height="925" alt="client_home_page" src="https://github.com/user-attachments/assets/81504761-468c-4c83-a4ee-e7bd47b89411" />
+<img width="1846" height="905" alt="car_wash" src="https://github.com/user-attachments/assets/63283116-78b2-4cea-8553-f9b69dcfd098" />
+<img width="1846" height="905" alt="cars_customers" src="https://github.com/user-attachments/assets/bbea1afc-49fd-4d80-ac60-7b090e2f9200" />
+<img width="1846" height="905" alt="car_lo" src="https://github.com/user-attachments/assets/aa205f92-83ec-4fd9-85d4-81141ceb055a" />
+<img width="1850" height="925" alt="car_client" src="https://github.com/user-attachments/assets/9930362c-9dae-4256-8731-418b65bf4a3b" />
+<img width="1850" height="925" alt="appointemetn2" src="https://github.com/user-attachments/assets/f3212650-fdb3-4682-84b6-609c259b8599" />
+<img width="1837" height="907" alt="appointement" src="https://github.com/user-attachments/assets/0c534784-dc5b-4955-8017-5a6d54234299" />
+<img width="1850" height="925" alt="add_car_client" src="https://github.com/user-attachments/assets/3b156b43-fa33-4d5d-bdb7-75278db82ee3" />
 | Dashboard | Job cards | Invoice |
 |---|---|---|
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Job cards](docs/screenshots/job-cards.png) | ![Invoice](docs/screenshots/invoice.png) |
